@@ -583,6 +583,61 @@ export const PRODUCTS_CATALOG = [
     },
     safetyInfo: ['Take under doctor guidance.'],
     variations: [{ label: '10', weight: '10 GM', price: 288, originalPrice: 320 }]
+  },
+  {
+    id: 'prod-malsukh',
+    name: 'Malsukh 100GM',
+    hindiName: 'मलसुख — पेट साफ, दिन खास',
+    category: 'Churna',
+    categoryId: 'churna',
+    price: 157,
+    originalPrice: 199,
+    weight: '100gm',
+    rating: 4.95,
+    reviewsCount: 320,
+    image: '/products/malsukh.png',
+    gallery: [
+      '/products/malsukh.png'
+    ],
+    tag: 'Natural Relief from Constipation',
+    inStock: true,
+    indicates: 'Healthy Digestion, Regular Bowel Movement, Constipation Relief',
+    shortDescription: 'Ayurvedic Proprietary Medicine for healthy digestion, promoting regular bowel movement, and gentle natural relief from constipation.',
+    fullDescription: 'Malsukh (मलसुख — पेट साफ, दिन खास) is a classical Ayurvedic proprietary digestive formulation crafted to support healthy digestion, promote regular bowel movement, and help relieve constipation naturally without harsh habit-forming laxatives.',
+    benefits: [
+      'Supports healthy digestion and natural gut motility',
+      'Promotes smooth, regular daily bowel movement',
+      'Helps relieve occasional and chronic constipation gently',
+      'Non-habit-forming Ayurvedic proprietary formulation'
+    ],
+    keyIngredients: [
+      'Classical Ayurvedic Digestive & Bowel-Regulating Botanicals'
+    ],
+    whyChoose: [
+      'Ayurvedic Proprietary Medicine crafted by Veda Finder',
+      'Gentle overnight comfort — पेट साफ, दिन खास',
+      '100% natural, free from synthetic laxatives and artificial additives'
+    ],
+    specifications: {
+      brand: 'Veda Finder',
+      productName: 'Malsukh',
+      category: 'Churna (Ayurvedic Proprietary Medicine)',
+      mainIngredient: 'Digestive & Bowel-Regulating Herbs',
+      form: 'Herbal Churna (Powder)',
+      netQuantity: '100 GM',
+      recommendedUsage: 'Take 3gm to 6gm daily',
+      howToUse: 'Take 3gm to 6gm with warm water or as advised by Physician',
+      suitableFor: 'Adults',
+      storage: 'Store in a cool and dry place, keep bottle tightly closed'
+    },
+    safetyInfo: [
+      'Take 3gm to 6gm with warm water or as advised by Physician.',
+      'Keep the container tightly closed after use.',
+      'Store in a cool, dry place away from direct sunlight.'
+    ],
+    variations: [
+      { label: '100', weight: '100 GM', price: 157, originalPrice: 199 }
+    ]
   }
 ];
 
