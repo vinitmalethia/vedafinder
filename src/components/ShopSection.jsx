@@ -1,10 +1,9 @@
 import React from 'react';
-import { Star, ShoppingBag, Eye, Sparkles, ArrowRight } from 'lucide-react';
+import { Star, ShoppingBag, Eye, Sparkles } from 'lucide-react';
 import { PRODUCTS_CATALOG } from '../data/products';
 
-export default function ShopSection({ onSelectProduct, onQuickView, onAddToCart, onBuyNow, onNavigate, isHome = true, limit = 4 }) {
-  // On home page, showcase only 4 top featured products
-  const featuredProducts = PRODUCTS_CATALOG.slice(0, limit);
+export default function ShopSection({ onSelectProduct, onQuickView, onAddToCart, onBuyNow, onNavigate, isHome = true, limit = null }) {
+  const featuredProducts = limit ? PRODUCTS_CATALOG.slice(0, limit) : PRODUCTS_CATALOG;
 
   return (
     <section id="shop" className="py-12 sm:py-20 bg-[#FAF7F2] border-t border-[#EAE2D2] relative">
@@ -147,19 +146,6 @@ export default function ShopSection({ onSelectProduct, onQuickView, onAddToCart,
             </div>
           ))}
         </div>
-
-        {/* View All In Store CTA Button on Home */}
-        {isHome && (
-          <div className="mt-8 sm:mt-12 text-center">
-            <button
-              onClick={() => onNavigate && onNavigate('Shop')}
-              className="group inline-flex items-center gap-2 sm:gap-3 px-6 sm:px-8 py-3 sm:py-3.5 rounded-full bg-[#183B2B] hover:bg-[#25553D] text-[#FAF7F2] font-medium text-xs sm:text-sm shadow-lg shadow-[#183B2B]/20 transition-all duration-300 hover:scale-[1.02]"
-            >
-              <span>Explore All 10 Formulations in Dispensary</span>
-              <ArrowRight className="w-4 h-4 stroke-[2.2] group-hover:translate-x-1 transition-transform" />
-            </button>
-          </div>
-        )}
 
       </div>
     </section>

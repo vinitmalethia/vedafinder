@@ -21,10 +21,9 @@ export default function HomePage({ onNavigate, onSelectProduct, onQuickView, onA
       {/* 4 Feature Pillars Banner */}
       <FeaturesBanner />
 
-      {/* Featured Classical Ayurvedic Formulations Section (Shows only curated 4 products) */}
+      {/* Classical Ayurvedic Formulations Section (Shows all products) */}
       <ShopSection 
         isHome={true}
-        limit={4}
         onNavigate={onNavigate}
         onSelectProduct={onSelectProduct}
         onQuickView={onQuickView}
