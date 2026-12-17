@@ -230,6 +230,22 @@ export default function AdminPage({
       indicates: 'Reproductive Health, Urinary Disorders, Prameha',
       ingredients: 'Naga, Vanga, Yashada Bhasma',
       usage: '125mg with honey or warm milk.'
+    },
+    {
+      id: 'p12',
+      sku: 'VF-CH-012',
+      name: 'Malsukh 100GM',
+      hindiName: 'मलसुख — पेट साफ, दिन खास',
+      category: 'Churna',
+      price: 157,
+      originalPrice: 199,
+      stock: 80,
+      salesCount: 0,
+      status: 'In Stock',
+      image: '/products/malsukh.png',
+      indicates: 'Healthy Digestion, Regular Bowel Movement, Constipation Relief',
+      ingredients: 'Ayurvedic Proprietary Digestive Formulation',
+      usage: 'Take 3gm to 6gm with warm water or as advised by Physician.'
     }
   ]);
 
@@ -1603,6 +1619,7 @@ export default function AdminPage({
                   <option value="/products/trivang-bhasma.png">Trivang Bhasma Pack</option>
                   <option value="/products/godanti-bhasma.png">Godanti Bhasma Pack</option>
                   <option value="/products/vang-bhasma.png">Vang Bhasma Pack</option>
+                  <option value="/products/malsukh.png">Malsukh 100GM Pack</option>
                 </select>
               </div>
 

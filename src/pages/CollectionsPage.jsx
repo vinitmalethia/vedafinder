@@ -22,11 +22,11 @@ export default function CollectionsPage({ onSelectProduct, onQuickView, onAddToC
     },
     {
       id: 'rasayana-collection',
-      title: 'Vitality & Daily Rasayana (ओज एवं रसायन)',
-      subtitle: 'Pure Herbal Potency for Modern Men & Women',
-      description: 'Potent formulations combining high-grade Shilajit, Swarna Makshik, Ashwagandha, and Safed Musli for cellular vitality, sustained vigor, and nervous resilience.',
-      badge: 'Ojas & Vigor',
-      products: PRODUCTS_CATALOG.filter(p => p.categoryId === 'capsules' || p.categoryId === 'herbal-tea')
+      title: 'Vitality, Digestion & Daily Rasayana (ओज एवं पाचन)',
+      subtitle: 'Pure Herbal Potency for Vitality & Digestive Harmony',
+      description: 'Potent formulations combining high-grade Shilajit, Ashwagandha, and classical digestive herbs for cellular vitality, healthy digestion, and daily wellness.',
+      badge: 'Ojas & Digestion',
+      products: PRODUCTS_CATALOG.filter(p => p.categoryId === 'capsules' || p.categoryId === 'herbal-tea' || p.categoryId === 'churna')
     }
   ];
 
