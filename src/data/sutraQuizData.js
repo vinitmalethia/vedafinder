@@ -4,7 +4,7 @@ export const DEFAULT_SUTRA_QUIZ = {
   sanskritTheme: 'द्रव्यगुणविवेकः • रसशास्त्रम्',
   duration: '5 Mins',
   totalQuestions: 1,
-  liveUntil: 'Sunday 10:00 PM IST',
+  liveUntil: '10:00 PM IST',
   questions: [
     {
       id: 'q1',

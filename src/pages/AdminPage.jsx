@@ -1037,7 +1037,7 @@ export default function AdminPage({
                     <label className="block font-bold text-[#174D3A] uppercase tracking-wider mb-1">Duration & Live Until</label>
                     <input
                       type="text"
-                      value={sutraQuiz.liveUntil || 'Sunday 10:00 PM IST'}
+                      value={sutraQuiz.liveUntil || '10:00 PM IST'}
                       onChange={(e) => handleQuizHeaderChange('liveUntil', e.target.value)}
                       className="w-full px-3.5 py-2 rounded-xl bg-[#FAF7F2] border border-[#D5C9B3] text-xs text-[#174D3A] focus:outline-none focus:border-[#174D3A]"
                     />

@@ -18,7 +18,7 @@ export default function Header({
   const navLinks = [
     { name: 'Home', id: 'Home' },
     { name: 'Shop', id: 'Shop' },
-    { name: 'The Sutra', id: 'The Sutra', badge: 'Sunday' },
+    { name: 'The Sutra', id: 'The Sutra', badge: 'Weekly' },
     { name: 'About Us', id: 'About Us' },
     { name: 'Blog', id: 'Blog' },
     { name: 'Contact', id: 'Contact' }

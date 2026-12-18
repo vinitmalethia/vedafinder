@@ -70,7 +70,7 @@ export default function SutraSection({ onExplore }) {
                 </div>
                 <div>
                   <span className="text-[10px] uppercase font-bold text-[#8FAFA0] block">SCHEDULE</span>
-                  <span className="text-xs sm:text-sm font-bold text-white">EVERY SUNDAY</span>
+                  <span className="text-xs sm:text-sm font-bold text-white">EVERY WEEK</span>
                 </div>
               </div>
 

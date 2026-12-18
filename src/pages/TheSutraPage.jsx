@@ -44,7 +44,7 @@ const PAST_ARCHIVES = [
   {
     week: 41,
     category: 'Rasashastra',
-    date: 'Sunday, 24 Sept 2026',
+    date: '24 Sept 2026',
     title: 'Sahasraputi Abhrak & Herbo-Mineral Alchemy',
     topScore: '100%',
     participants: 1240,
@@ -65,7 +65,7 @@ const PAST_ARCHIVES = [
   {
     week: 40,
     category: 'Dravyaguna',
-    date: 'Sunday, 17 Sept 2026',
+    date: '17 Sept 2026',
     title: 'Triphala Rasayana, Ojas & Longevity Protocols',
     topScore: '100%',
     participants: 980,
@@ -86,7 +86,7 @@ const PAST_ARCHIVES = [
   {
     week: 39,
     category: 'Samhita',
-    date: 'Sunday, 10 Sept 2026',
+    date: '10 Sept 2026',
     title: 'Tridosha Siddhanta & Agni Metabolism',
     topScore: '100%',
     participants: 1120,
@@ -115,7 +115,7 @@ const HALL_OF_FAME = [
     time: '2m 14s',
     city: 'All India Institute of Ayurveda, New Delhi',
     prize: '100% FREE Product Gift (Abhrak Bhasma 1000 Puti) + Gold Certificate',
-    badge: '🥇 Sunday Champion',
+    badge: '🥇 Weekly Champion',
     week: 42
   },
   {
@@ -209,7 +209,7 @@ export default function TheSutraPage({ onNavigate }) {
   const [archiveFilter, setArchiveFilter] = useState('All');
   const [activeQuestionIndex, setActiveQuestionIndex] = useState(0);
 
-  // Live Countdown Timer (Simulated Sunday Window: Closes in hours/mins/secs)
+  // Live Countdown Timer (Weekly Challenge Window: Closes in hours/mins/secs)
   const [timeLeft, setTimeLeft] = useState({
     hours: 4,
     minutes: 17,
@@ -301,7 +301,7 @@ export default function TheSutraPage({ onNavigate }) {
       `───────────────────────────────`,
       ``,
       `🌿 *Submitted via Veda Finder — The Sutra Platform*`,
-      `Please record my answers, rank for the Sunday Hall of Fame, and process my reward claim. Dhanyavaad!`
+      `Please record my answers, rank for the Weekly Hall of Fame, and process my reward claim. Dhanyavaad!`
     ].join('\n');
   };
 
@@ -449,7 +449,7 @@ export default function TheSutraPage({ onNavigate }) {
             <div className="pt-2 flex items-center justify-center gap-2.5 sm:gap-4 text-xs sm:text-sm flex-wrap">
               <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-900/90 text-emerald-300 border border-emerald-500/50 font-bold shadow-md">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-                <span>● LIVE EVERY SUNDAY</span>
+                <span>● LIVE WEEKLY CHALLENGE</span>
               </span>
               <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#143325] text-[#DFCFA8] border border-[#C59A4E]/40 font-semibold shadow-md">
                 <Clock className="w-3.5 h-3.5 text-[#C59A4E]" />
@@ -639,7 +639,7 @@ export default function TheSutraPage({ onNavigate }) {
                   </h3>
                   <p className="text-sm text-[#B4D0C2] max-w-lg mx-auto">
                     {scoreResult.isWinner
-                      ? `Congratulations ${scoreResult.name}! You scored ${scoreResult.percentage}% in Week ${currentQuiz.week} and qualified for the Sunday Hall of Fame!`
+                      ? `Congratulations ${scoreResult.name}! You scored ${scoreResult.percentage}% in Week ${currentQuiz.week} and qualified for the Weekly Hall of Fame!`
                       : `Well attempted, ${scoreResult.name}! You scored ${scoreResult.score} out of ${scoreResult.total} (${scoreResult.percentage}%). Keep deepening your classical Samhita study!`}
                   </p>
                 </div>
@@ -821,10 +821,10 @@ export default function TheSutraPage({ onNavigate }) {
                     <span>RECORD YOUR ENTRY</span>
                   </div>
                   <h3 className="font-serif text-2xl sm:text-3xl font-bold text-[#183B2B]">
-                    Submit Your Answer & Claim Your Sunday Reward
+                    Submit Your Answer & Claim Your Reward
                   </h3>
                   <p className="text-xs sm:text-sm text-[#6B7E72]">
-                    Your answer, score, and unlocked reward will be forwarded directly to the Veda Finder WhatsApp desk (<strong>+91 9888335557</strong>) to verify your rank in the Sunday Hall of Fame.
+                    Your answer, score, and unlocked reward will be forwarded directly to the Veda Finder WhatsApp desk (<strong>+91 9888335557</strong>) to verify your rank in the Weekly Hall of Fame.
                   </p>
                 </div>
 
@@ -1073,7 +1073,7 @@ export default function TheSutraPage({ onNavigate }) {
                       Keep Your Sutra Streak Alive
                     </h3>
                     <p className="text-xs text-[#6B7E72]">
-                      Complete every Sunday to unlock the Annual Acharya Badge.
+                      Complete every weekly challenge to unlock the Annual Acharya Badge.
                     </p>
                   </div>
                 </div>
@@ -1118,7 +1118,7 @@ export default function TheSutraPage({ onNavigate }) {
                 <div className="grid grid-cols-2 gap-3">
                   {[
                     { icon: '🌿', title: 'First Step', desc: 'Completed 1st Challenge', unlocked: true },
-                    { icon: '🏆', title: '3 Challenges', desc: 'Active Sunday Scholar', unlocked: true },
+                    { icon: '🏆', title: '3 Challenges', desc: 'Active Weekly Scholar', unlocked: true },
                     { icon: '📜', title: 'Sutra Scholar', desc: 'Scored 80%+ Twice', unlocked: true },
                     { icon: '✨', title: 'Ayurveda Explorer', desc: 'All 5 Samhita Pillars', unlocked: false }
                   ].map((b, bIdx) => (
@@ -1284,7 +1284,7 @@ export default function TheSutraPage({ onNavigate }) {
             {/* Header */}
             <div className="bg-white rounded-3xl p-8 sm:p-12 border border-[#E3D8C3] shadow-sm text-center space-y-3">
               <span className="text-[11px] font-bold uppercase tracking-widest text-[#8C682D] bg-[#FAF3E6] px-4 py-1.5 rounded-full border border-[#E4D5B9]">
-                SUNDAY CHAMPIONS
+                WEEKLY CHAMPIONS
               </span>
               <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#183B2B]">
                 ✦ Sutra Hall of Fame
@@ -1351,7 +1351,7 @@ export default function TheSutraPage({ onNavigate }) {
             {/* Previous Champions History */}
             <div className="bg-white rounded-3xl p-6 sm:p-8 border border-[#E3D8C3] shadow-sm space-y-4">
               <h3 className="font-serif text-xl font-bold text-[#183B2B]">
-                Previous Sunday Champions Archive
+                Previous Weekly Champions Archive
               </h3>
               <div className="flex flex-wrap gap-2.5">
                 {['Week 41: Dr. Ananya Sen (IMS BHU)', 'Week 40: Dr. Harish Joshi (NIA)', 'Week 39: Vaidya M. Pillai (Kerala)', 'Week 38: Dr. K. Deshmukh (Pune)'].map((champ, idx) => (
@@ -1461,7 +1461,7 @@ export default function TheSutraPage({ onNavigate }) {
                 The Sutra Archive
               </h2>
               <p className="text-sm sm:text-base text-[#4A5D51] max-w-2xl mx-auto leading-relaxed">
-                Explore classical questions, authentic shlokas, and explanatory breakdowns from previous Sunday challenges.
+                Explore classical questions, authentic shlokas, and explanatory breakdowns from previous weekly challenges.
               </p>
 
               {/* Category Filter Pills */}
@@ -1583,7 +1583,7 @@ export default function TheSutraPage({ onNavigate }) {
               <div className="pt-4 flex items-center justify-between border-t border-[#DFCFA8] max-w-lg mx-auto text-left text-xs text-[#6B7E72]">
                 <div>
                   <span className="block font-bold text-[#183B2B]">Token ID: VS-2026-8842</span>
-                  <span>Date: Sunday, 2026</span>
+                  <span>Date: 2026</span>
                 </div>
                 <div className="text-right">
                   <span className="font-serif font-bold text-[#183B2B] block">Veda Finder Council</span>
@@ -1608,7 +1608,7 @@ export default function TheSutraPage({ onNavigate }) {
               One Question. One Discovery. One Step Deeper Into Ayurveda.
             </h2>
             <p className="text-sm sm:text-base text-[#C7DFD3] max-w-xl mx-auto">
-              Are you ready for the next SUTRA? Join hundreds of fellow Vaidyas, students, and seekers every Sunday.
+              Are you ready for the next SUTRA? Join hundreds of fellow Vaidyas, students, and seekers every week.
             </p>
             <div className="pt-4">
               <button
@@ -1620,7 +1620,7 @@ export default function TheSutraPage({ onNavigate }) {
               </button>
             </div>
             <p className="text-xs text-[#8FAFA0] pt-2">
-              Every Sunday • 10:00 AM to 10:00 PM IST • Veda Finder
+              Weekly Challenge • 10:00 AM to 10:00 PM IST • Veda Finder
             </p>
           </div>
         </div>
