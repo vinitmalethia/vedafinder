@@ -68,7 +68,7 @@ export const PRODUCTS_CATALOG = [
     hindiName: 'अभ्रक भस्म (१,००० पुटी) - १० ग्राम',
     category: 'Bhasma',
     categoryId: 'bhasma',
-    price: 447,
+    price: 472,
     originalPrice: 497,
     weight: '10gm',
     rating: 4.95,
@@ -115,7 +115,7 @@ export const PRODUCTS_CATALOG = [
       'Keep away from children.'
     ],
     variations: [
-      { label: '10', weight: '10 GM', price: 447, originalPrice: 497 }
+      { label: '10', weight: '10 GM', price: 472, originalPrice: 497 }
     ]
   },
   {
@@ -124,7 +124,7 @@ export const PRODUCTS_CATALOG = [
     hindiName: 'अभ्रक भस्म (१०० पुटी) - १० ग्राम',
     category: 'Bhasma',
     categoryId: 'bhasma',
-    price: 171,
+    price: 181,
     originalPrice: 190,
     weight: '10gm',
     rating: 4.88,
@@ -167,7 +167,7 @@ export const PRODUCTS_CATALOG = [
       'Use strictly per Ayurvedic physician instructions.'
     ],
     variations: [
-      { label: '10', weight: '10 GM', price: 171, originalPrice: 190 }
+      { label: '10', weight: '10 GM', price: 181, originalPrice: 190 }
     ]
   },
   {
@@ -176,7 +176,7 @@ export const PRODUCTS_CATALOG = [
     hindiName: 'गोदन्ती भस्म - १० ग्राम',
     category: 'Bhasma',
     categoryId: 'bhasma',
-    price: 97,
+    price: 103,
     originalPrice: 108,
     weight: '10gm',
     rating: 4.89,
@@ -220,7 +220,7 @@ export const PRODUCTS_CATALOG = [
       'Consult Ayurvedic doctor for dosage in fever or children.'
     ],
     variations: [
-      { label: '10', weight: '10 GM', price: 97, originalPrice: 108 }
+      { label: '10', weight: '10 GM', price: 103, originalPrice: 108 }
     ]
   },
   {
@@ -229,7 +229,7 @@ export const PRODUCTS_CATALOG = [
     hindiName: 'प्रवाल पिष्टी - १० ग्राम',
     category: 'Pishti',
     categoryId: 'pishti',
-    price: 387,
+    price: 409,
     originalPrice: 430,
     weight: '10gm',
     rating: 4.94,
@@ -274,7 +274,7 @@ export const PRODUCTS_CATALOG = [
       'Safe for extended Ayurvedic use under physician guidance.'
     ],
     variations: [
-      { label: '10', weight: '10 GM', price: 387, originalPrice: 430 }
+      { label: '10', weight: '10 GM', price: 409, originalPrice: 430 }
     ]
   },
   {
@@ -283,7 +283,7 @@ export const PRODUCTS_CATALOG = [
     hindiName: 'मोती पिष्टी भस्म - १० ग्राम',
     category: 'Pishti',
     categoryId: 'pishti',
-    price: 779,
+    price: 822,
     originalPrice: 865,
     weight: '10gm',
     rating: 4.97,
@@ -329,7 +329,7 @@ export const PRODUCTS_CATALOG = [
       'Consult doctor for precise dosage.'
     ],
     variations: [
-      { label: '10', weight: '10 GM', price: 779, originalPrice: 865 }
+      { label: '10', weight: '10 GM', price: 822, originalPrice: 865 }
     ]
   },
   {
@@ -338,7 +338,7 @@ export const PRODUCTS_CATALOG = [
     hindiName: 'वंग भस्म - १० ग्राम',
     category: 'Bhasma',
     categoryId: 'bhasma',
-    price: 192,
+    price: 202,
     originalPrice: 213,
     weight: '10gm',
     rating: 4.91,
@@ -372,7 +372,7 @@ export const PRODUCTS_CATALOG = [
       storage: 'Dry cool area'
     },
     safetyInfo: ['To be taken under Ayurvedic physician advice.'],
-    variations: [{ label: '10', weight: '10 GM', price: 192, originalPrice: 213 }]
+    variations: [{ label: '10', weight: '10 GM', price: 202, originalPrice: 213 }]
   },
   {
     id: 'prod-loha-bhasma',
@@ -380,7 +380,7 @@ export const PRODUCTS_CATALOG = [
     hindiName: 'लौह भस्म - १० ग्राम',
     category: 'Bhasma',
     categoryId: 'bhasma',
-    price: 117,
+    price: 124,
     originalPrice: 130,
     weight: '10gm',
     rating: 4.93,
@@ -414,7 +414,7 @@ export const PRODUCTS_CATALOG = [
       storage: 'Keep in dry airtight jar'
     },
     safetyInfo: ['Take under doctor guidance.'],
-    variations: [{ label: '10', weight: '10 GM', price: 117, originalPrice: 130 }]
+    variations: [{ label: '10', weight: '10 GM', price: 124, originalPrice: 130 }]
   },
   {
     id: 'prod-agnisip-tea',
@@ -422,7 +422,7 @@ export const PRODUCTS_CATALOG = [
     hindiName: 'अग्निसिप - हर्बल डाइजेस्टिव टी (२० पिरामिड बैग)',
     category: 'Herbal Tea',
     categoryId: 'herbal-tea',
-    price: 719,
+    price: 759,
     originalPrice: 799,
     weight: '20 Pyramid Tea Bags',
     rating: 4.96,
@@ -456,7 +456,7 @@ export const PRODUCTS_CATALOG = [
       storage: 'Store in cool dry place'
     },
     safetyInfo: ['Safe for regular daily consumption.'],
-    variations: [{ label: '20 Bags', weight: '20 Bags', price: 719, originalPrice: 799 }]
+    variations: [{ label: '20 Bags', weight: '20 Bags', price: 759, originalPrice: 799 }]
   },
   {
     id: 'prod-chandi-bhasma',
@@ -464,7 +464,7 @@ export const PRODUCTS_CATALOG = [
     hindiName: 'चांदी भस्म (रजत भस्म) - ५ ग्राम',
     category: 'Bhasma',
     categoryId: 'bhasma',
-    price: 6030,
+    price: 6365,
     originalPrice: 6700,
     weight: '5gm',
     rating: 4.98,
@@ -498,7 +498,7 @@ export const PRODUCTS_CATALOG = [
       storage: 'Airtight glass bottle'
     },
     safetyInfo: ['Use strictly under physician supervision.'],
-    variations: [{ label: '5', weight: '5 GM', price: 6030, originalPrice: 6700 }]
+    variations: [{ label: '5', weight: '5 GM', price: 6365, originalPrice: 6700 }]
   },
   {
     id: 'prod-nar-ojas',
@@ -506,7 +506,7 @@ export const PRODUCTS_CATALOG = [
     hindiName: 'नर ओज कैप्सूल - नर में ओज, जीवन में तेज',
     category: 'Capsules',
     categoryId: 'capsules',
-    price: 3843,
+    price: 4057,
     originalPrice: 4270,
     weight: '90 Capsules',
     rating: 4.98,
@@ -540,7 +540,7 @@ export const PRODUCTS_CATALOG = [
       storage: 'Store in cool and dry place'
     },
     safetyInfo: ['For adult men only.'],
-    variations: [{ label: '90 Caps', weight: '90 Capsules', price: 3843, originalPrice: 4270 }]
+    variations: [{ label: '90 Caps', weight: '90 Capsules', price: 4057, originalPrice: 4270 }]
   },
   {
     id: 'prod-trivang-bhasma',
@@ -548,7 +548,7 @@ export const PRODUCTS_CATALOG = [
     hindiName: 'त्रिवंग भस्म - १० ग्राम',
     category: 'Bhasma',
     categoryId: 'bhasma',
-    price: 288,
+    price: 304,
     originalPrice: 320,
     weight: '10gm',
     rating: 4.90,
@@ -582,7 +582,7 @@ export const PRODUCTS_CATALOG = [
       storage: 'Dry cool place'
     },
     safetyInfo: ['Take under doctor guidance.'],
-    variations: [{ label: '10', weight: '10 GM', price: 288, originalPrice: 320 }]
+    variations: [{ label: '10', weight: '10 GM', price: 304, originalPrice: 320 }]
   },
   {
     id: 'prod-malsukh',
@@ -590,8 +590,8 @@ export const PRODUCTS_CATALOG = [
     hindiName: 'मलसुख — पेट साफ, दिन खास',
     category: 'Churna',
     categoryId: 'churna',
-    price: 157,
-    originalPrice: 199,
+    price: 149,
+    originalPrice: 157,
     weight: '100gm',
     rating: 4.95,
     reviewsCount: 320,
@@ -636,7 +636,7 @@ export const PRODUCTS_CATALOG = [
       'Store in a cool, dry place away from direct sunlight.'
     ],
     variations: [
-      { label: '100', weight: '100 GM', price: 157, originalPrice: 199 }
+      { label: '100', weight: '100 GM', price: 149, originalPrice: 157 }
     ]
   },
   {
@@ -645,8 +645,8 @@ export const PRODUCTS_CATALOG = [
     hindiName: 'स्वर्ण भस्म - १ ग्राम (शुद्ध स्वर्ण)',
     category: 'Bhasma',
     categoryId: 'bhasma',
-    price: 17997,
-    originalPrice: 19999,
+    price: 17097,
+    originalPrice: 17997,
     weight: '1gm',
     rating: 4.99,
     reviewsCount: 195,
@@ -691,7 +691,7 @@ export const PRODUCTS_CATALOG = [
       'Keep away from children.'
     ],
     variations: [
-      { label: '1', weight: '1 GM', price: 17997, originalPrice: 19999 }
+      { label: '1', weight: '1 GM', price: 17097, originalPrice: 17997 }
     ]
   },
   {
@@ -700,8 +700,8 @@ export const PRODUCTS_CATALOG = [
     hindiName: 'लिवोरा सिरप - लिवर केयर (२०० मिली)',
     category: 'Syrup',
     categoryId: 'syrup',
-    price: 217,
-    originalPrice: 275,
+    price: 206,
+    originalPrice: 217,
     weight: '200ml',
     rating: 4.94,
     reviewsCount: 410,
@@ -746,7 +746,7 @@ export const PRODUCTS_CATALOG = [
       'Store in a cool, dry place.'
     ],
     variations: [
-      { label: '200ml', weight: '200 ML', price: 217, originalPrice: 275 }
+      { label: '200ml', weight: '200 ML', price: 206, originalPrice: 217 }
     ]
   }
 ];
@@ -760,14 +760,14 @@ export const CATEGORIES = [
     count: '8 Formulations',
     image: '/products/abhrak-bhasma.png',
     items: [
-      { name: 'Abhrak Bhasma 1000 10GM', price: 447, image: '/products/abhrak-bhasma.png', rating: 4.95 },
-      { name: 'Abhrak Bhasma 100 10GM', price: 171, image: '/products/abhrak-bhasma-100.png', rating: 4.88 },
-      { name: 'Loh Bhasma 10GM', price: 117, image: '/products/loha-bhasma.png', rating: 4.93 },
-      { name: 'Chandi', price: 6030, image: '/products/chandi-bhasma.png', rating: 4.98 },
-      { name: 'Swarna Bhasma 1GM', price: 17997, image: '/products/swarna-bhasma.png', rating: 4.99 },
-      { name: 'Godanti Bhasma 10GM', price: 97, image: '/products/godanti-bhasma.png', rating: 4.89 },
-      { name: 'Vang Bhasma 10GM', price: 192, image: '/products/vang-bhasma.png', rating: 4.91 },
-      { name: 'Trivang Bhasma 10GM', price: 288, image: '/products/trivang-bhasma.png', rating: 4.90 }
+      { name: 'Abhrak Bhasma 1000 10GM', price: 472, image: '/products/abhrak-bhasma.png', rating: 4.95 },
+      { name: 'Abhrak Bhasma 100 10GM', price: 181, image: '/products/abhrak-bhasma-100.png', rating: 4.88 },
+      { name: 'Loh Bhasma 10GM', price: 124, image: '/products/loha-bhasma.png', rating: 4.93 },
+      { name: 'Chandi', price: 6365, image: '/products/chandi-bhasma.png', rating: 4.98 },
+      { name: 'Swarna Bhasma 1GM', price: 17097, image: '/products/swarna-bhasma.png', rating: 4.99 },
+      { name: 'Godanti Bhasma 10GM', price: 103, image: '/products/godanti-bhasma.png', rating: 4.89 },
+      { name: 'Vang Bhasma 10GM', price: 202, image: '/products/vang-bhasma.png', rating: 4.91 },
+      { name: 'Trivang Bhasma 10GM', price: 304, image: '/products/trivang-bhasma.png', rating: 4.90 }
     ]
   },
   {
@@ -778,8 +778,8 @@ export const CATEGORIES = [
     count: '2 Formulations',
     image: '/products/moti-pishti.png',
     items: [
-      { name: 'Moti Pishti Bhasma 10GM', price: 779, image: '/products/moti-pishti.png', rating: 4.97 },
-      { name: 'Praval Pishti 10GM', price: 387, image: '/products/praval-pishti.png', rating: 4.94 }
+      { name: 'Moti Pishti Bhasma 10GM', price: 822, image: '/products/moti-pishti.png', rating: 4.97 },
+      { name: 'Praval Pishti 10GM', price: 409, image: '/products/praval-pishti.png', rating: 4.94 }
     ]
   },
   {
@@ -790,7 +790,7 @@ export const CATEGORIES = [
     count: '1 Formulation',
     image: '/products/nar-ojas.png',
     items: [
-      { name: 'Nar Ojas Capsules (90 Caps)', price: 3843, image: '/products/nar-ojas.png', rating: 4.98 }
+      { name: 'Nar Ojas Capsules (90 Caps)', price: 4057, image: '/products/nar-ojas.png', rating: 4.98 }
     ]
   },
   {
@@ -801,7 +801,7 @@ export const CATEGORIES = [
     count: 'Agnisip 20 Bags',
     image: '/products/agnisip-tea.png',
     items: [
-      { name: 'Agnisip', price: 719, image: '/products/agnisip-tea.png', rating: 4.96 }
+      { name: 'Agnisip', price: 759, image: '/products/agnisip-tea.png', rating: 4.96 }
     ]
   }
 ];
