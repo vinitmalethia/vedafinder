@@ -26,7 +26,7 @@ export default function CollectionsPage({ onSelectProduct, onQuickView, onAddToC
       subtitle: 'Pure Herbal Potency for Vitality & Digestive Harmony',
       description: 'Potent formulations combining high-grade Shilajit, Ashwagandha, and classical digestive herbs for cellular vitality, healthy digestion, and daily wellness.',
       badge: 'Ojas & Digestion',
-      products: PRODUCTS_CATALOG.filter(p => p.categoryId === 'capsules' || p.categoryId === 'herbal-tea' || p.categoryId === 'churna')
+      products: PRODUCTS_CATALOG.filter(p => p.categoryId === 'capsules' || p.categoryId === 'herbal-tea' || p.categoryId === 'churna' || p.categoryId === 'syrup')
     }
   ];
 

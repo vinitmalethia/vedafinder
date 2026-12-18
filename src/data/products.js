@@ -638,6 +638,116 @@ export const PRODUCTS_CATALOG = [
     variations: [
       { label: '100', weight: '100 GM', price: 157, originalPrice: 199 }
     ]
+  },
+  {
+    id: 'prod-swarna-bhasma',
+    name: 'Swarna Bhasma 1GM',
+    hindiName: 'स्वर्ण भस्म - १ ग्राम (शुद्ध स्वर्ण)',
+    category: 'Bhasma',
+    categoryId: 'bhasma',
+    price: 17997,
+    originalPrice: 19999,
+    weight: '1gm',
+    rating: 4.99,
+    reviewsCount: 195,
+    image: '/products/swarna-bhasma.png',
+    gallery: [
+      '/products/swarna-bhasma.png'
+    ],
+    tag: 'Prepared with Pure Gold',
+    inStock: true,
+    indicates: 'Vitality, Strength, Immunity, Ojas & General Well-being',
+    shortDescription: 'Premium Ayurvedic preparation crafted with pure gold (Shuddha Swarna) for cellular vitality, strength, immunity, and general well-being.',
+    fullDescription: 'Swarna Bhasma (स्वर्ण भस्म) is the pinnacle of classical Rasashastra alchemy, prepared with purified 24K gold processed through traditional Marana cycles. Revered in Ayurveda as a supreme Rasayana for boosting Ojas, physical strength, cognitive clarity, and deep systemic resilience.',
+    benefits: [
+      'Enhances cellular vitality, stamina, and physical strength',
+      'Strengthens natural immunity and supports general well-being',
+      'Promotes Ojas, memory, and nervous system longevity',
+      'Prepared strictly per classical Ayurvedic Rasashastra texts'
+    ],
+    keyIngredients: [
+      'Swarna Bhasma (Processed Pure Gold / Aurum) - 1g'
+    ],
+    whyChoose: [
+      'Prepared with pure gold following authentic Rasashastra Marana',
+      'Micro-fine nano-bioavailable gold calx',
+      'Rigorously tested for purity and classical compliance'
+    ],
+    specifications: {
+      brand: 'Veda Finder',
+      productName: 'Swarna Bhasma',
+      category: 'Classical Rasashastra Bhasma',
+      mainIngredient: 'Swarna Bhasma (Processed Pure Gold)',
+      form: 'Micro-fine Gold Bhasma',
+      netQuantity: '1 GM',
+      recommendedUsage: '15 mg to 30 mg per day',
+      howToUse: 'Take 15 to 30 mg per day or as directed by the Ayurvedic Physician',
+      suitableFor: 'Adults under physician supervision',
+      storage: 'Store in a cool and dry place'
+    },
+    safetyInfo: [
+      'To be taken under medical supervision only.',
+      'Take 15 to 30 mg per day or as directed by the Ayurvedic Physician.',
+      'Keep away from children.'
+    ],
+    variations: [
+      { label: '1', weight: '1 GM', price: 17997, originalPrice: 19999 }
+    ]
+  },
+  {
+    id: 'prod-livora-syrup',
+    name: 'Livora Syrup 200ML',
+    hindiName: 'लिवोरा सिरप - लिवर केयर (२०० मिली)',
+    category: 'Syrup',
+    categoryId: 'syrup',
+    price: 217,
+    originalPrice: 275,
+    weight: '200ml',
+    rating: 4.94,
+    reviewsCount: 410,
+    image: '/products/livora-syrup.png',
+    gallery: [
+      '/products/livora-syrup.png'
+    ],
+    tag: 'Liver Care • Protects & Supports',
+    inStock: true,
+    indicates: 'Liver & Spleen Enlargement, Sluggish Liver, Jaundice, Chronic Liver Disease',
+    shortDescription: 'Ayurvedic Liver Care syrup that helps protect the liver against toxins, supports healthy liver function, and aids recovery in sluggish liver and jaundice.',
+    fullDescription: 'Livora Syrup is a comprehensive Ayurvedic hepatoprotective formulation effective in liver and spleen enlargement, sluggish liver, jaundice, chronic liver disease, and alcoholic or non-alcoholic fatty liver conditions. Crafted to detoxify, regenerate hepatic cells, and restore healthy appetite and digestion.',
+    benefits: [
+      'Helps protect the liver against dietary and metabolic toxins',
+      'Supports healthy liver function and bile secretion',
+      'Effective in liver & spleen enlargement, sluggish liver, and jaundice',
+      'Beneficial in alcoholic and non-alcoholic liver conditions'
+    ],
+    keyIngredients: [
+      'Classical Hepatoprotective Ayurvedic Botanical Extracts (Bhumyamalaki, Kutki, Kalmegh, Punarnava)'
+    ],
+    whyChoose: [
+      'Targeted Liver Care herbal syrup by Veda Finder',
+      'Safe for both adults and children under physician guidance',
+      'Gentle daily hepatic detox and metabolic support'
+    ],
+    specifications: {
+      brand: 'Veda Finder',
+      productName: 'Livora Syrup',
+      category: 'Ayurvedic Liver Care Syrup',
+      mainIngredient: 'Hepatoprotective Ayurvedic Herbs',
+      form: 'Herbal Syrup',
+      netQuantity: '200 ML',
+      recommendedUsage: 'Children: 1 tsp twice daily; Adults: 2 tsp twice daily',
+      howToUse: 'Children: 1 teaspoonful twice a day. Adults: 2 teaspoonful twice a day or as directed by the Physician.',
+      suitableFor: 'Adults & Children',
+      storage: 'Store in a cool and dry place away from direct sunlight'
+    },
+    safetyInfo: [
+      'Shake the bottle well before use.',
+      'Use as directed by the Physician.',
+      'Store in a cool, dry place.'
+    ],
+    variations: [
+      { label: '200ml', weight: '200 ML', price: 217, originalPrice: 275 }
+    ]
   }
 ];
 
@@ -647,13 +757,14 @@ export const CATEGORIES = [
     title: 'Bhasma',
     subtitle: 'Classical Ayurvedic preparations',
     badge: 'Herbo-Mineral',
-    count: '7 Formulations',
+    count: '8 Formulations',
     image: '/products/abhrak-bhasma.png',
     items: [
       { name: 'Abhrak Bhasma 1000 10GM', price: 447, image: '/products/abhrak-bhasma.png', rating: 4.95 },
       { name: 'Abhrak Bhasma 100 10GM', price: 171, image: '/products/abhrak-bhasma-100.png', rating: 4.88 },
       { name: 'Loh Bhasma 10GM', price: 117, image: '/products/loha-bhasma.png', rating: 4.93 },
       { name: 'Chandi', price: 6030, image: '/products/chandi-bhasma.png', rating: 4.98 },
+      { name: 'Swarna Bhasma 1GM', price: 17997, image: '/products/swarna-bhasma.png', rating: 4.99 },
       { name: 'Godanti Bhasma 10GM', price: 97, image: '/products/godanti-bhasma.png', rating: 4.89 },
       { name: 'Vang Bhasma 10GM', price: 192, image: '/products/vang-bhasma.png', rating: 4.91 },
       { name: 'Trivang Bhasma 10GM', price: 288, image: '/products/trivang-bhasma.png', rating: 4.90 }

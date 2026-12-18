@@ -246,6 +246,38 @@ export default function AdminPage({
       indicates: 'Healthy Digestion, Regular Bowel Movement, Constipation Relief',
       ingredients: 'Ayurvedic Proprietary Digestive Formulation',
       usage: 'Take 3gm to 6gm with warm water or as advised by Physician.'
+    },
+    {
+      id: 'p13',
+      sku: 'VF-BH-013',
+      name: 'Swarna Bhasma 1GM',
+      hindiName: 'स्वर्ण भस्म - १ ग्राम (शुद्ध स्वर्ण)',
+      category: 'Bhasma',
+      price: 17997,
+      originalPrice: 19999,
+      stock: 10,
+      salesCount: 0,
+      status: 'In Stock',
+      image: '/products/swarna-bhasma.png',
+      indicates: 'Vitality, Strength, Immunity, Ojas & General Well-being',
+      ingredients: 'Swarna Bhasma (Processed Pure Gold / Aurum) - 1g',
+      usage: 'Take 15 to 30 mg per day or as directed by the Ayurvedic Physician.'
+    },
+    {
+      id: 'p14',
+      sku: 'VF-SY-014',
+      name: 'Livora Syrup 200ML',
+      hindiName: 'लिवोरा सिरप - लिवर केयर (२०० मिली)',
+      category: 'Syrup',
+      price: 217,
+      originalPrice: 275,
+      stock: 95,
+      salesCount: 0,
+      status: 'In Stock',
+      image: '/products/livora-syrup.png',
+      indicates: 'Liver & Spleen Enlargement, Sluggish Liver, Jaundice, Chronic Liver Disease',
+      ingredients: 'Hepatoprotective Ayurvedic Herbal Formulation',
+      usage: 'Children: 1 tsp twice daily; Adults: 2 tsp twice daily or as directed by Physician.'
     }
   ]);
 
@@ -1620,6 +1652,8 @@ export default function AdminPage({
                   <option value="/products/godanti-bhasma.png">Godanti Bhasma Pack</option>
                   <option value="/products/vang-bhasma.png">Vang Bhasma Pack</option>
                   <option value="/products/malsukh.png">Malsukh 100GM Pack</option>
+                  <option value="/products/swarna-bhasma.png">Swarna Bhasma 1GM Pack</option>
+                  <option value="/products/livora-syrup.png">Livora Syrup 200ML Pack</option>
                 </select>
               </div>
 

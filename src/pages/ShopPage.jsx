@@ -20,6 +20,7 @@ export default function ShopPage({ initialCategory = 'all', onSelectProduct, onQ
     { id: 'capsules', name: 'Capsules (कैप्सूल)', count: PRODUCTS_CATALOG.filter(p => p.categoryId === 'capsules').length },
     { id: 'herbal-tea', name: 'Herbal Tea (हर्बल टी)', count: PRODUCTS_CATALOG.filter(p => p.categoryId === 'herbal-tea').length },
     { id: 'churna', name: 'Churna (चूर्ण)', count: PRODUCTS_CATALOG.filter(p => p.categoryId === 'churna').length },
+    { id: 'syrup', name: 'Syrup (सिरप)', count: PRODUCTS_CATALOG.filter(p => p.categoryId === 'syrup').length },
   ];
 
   // Filtering
