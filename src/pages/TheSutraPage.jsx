@@ -710,7 +710,7 @@ export default function TheSutraPage({ onNavigate }) {
             )}
 
             {/* Official Sutra Quiz Competition Poster */}
-            <div className="bg-white rounded-3xl p-4 sm:p-8 border-2 border-[#C59A4E]/50 shadow-xl flex justify-center">
+            <div className="bg-white rounded-3xl p-4 sm:p-8 border-2 border-[#C59A4E]/50 shadow-xl flex flex-col items-center gap-6">
               <div className="max-w-3xl w-full rounded-2xl overflow-hidden border border-[#DFCFA8] shadow-lg">
                 <img
                   src={sutraPoster}
@@ -718,6 +718,17 @@ export default function TheSutraPage({ onNavigate }) {
                   className="w-full h-auto object-contain block"
                 />
               </div>
+
+              <a
+                href="https://forms.gle/qALoWouWupuNbxxz8"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-[#183B2B] to-[#122E21] hover:from-[#1F4D38] hover:to-[#183B2B] text-[#FAF7F2] font-bold text-sm sm:text-base border border-[#C59A4E]/50 shadow-xl hover:shadow-2xl hover:scale-[1.02] active:scale-95 transition-all group"
+              >
+                <Sparkles className="w-4 h-4 text-[#E6C887]" />
+                <span>PARTICIPATE IN THE SUTRA QUIZ</span>
+                <ExternalLink className="w-4 h-4 text-[#E6C887] group-hover:translate-x-0.5 transition-transform" />
+              </a>
             </div>
 
           </div>
