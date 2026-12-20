@@ -16,10 +16,9 @@ export default function CartDrawer({ isOpen, onClose, cartItems, setCartItems, o
 
   const subtotal = cartItems.reduce((acc, item) => acc + item.price * item.quantity, 0);
   const freeShippingThreshold = 499;
-  const isTestProductOnly = cartItems.length > 0 && cartItems.every(item => item.id === 'prod-test-rs1');
-  const shippingFee = (subtotal >= freeShippingThreshold || isTestProductOnly) ? 0 : 60;
+  const shippingFee = subtotal >= freeShippingThreshold ? 0 : 60;
   const finalTotal = subtotal + shippingFee;
-  const progressPercent = isTestProductOnly ? 100 : Math.min(100, (subtotal / freeShippingThreshold) * 100);
+  const progressPercent = Math.min(100, (subtotal / freeShippingThreshold) * 100);
 
   const updateQuantity = (id, delta) => {
     setCartItems(prev => prev.map(item => {
@@ -212,9 +211,7 @@ export default function CartDrawer({ isOpen, onClose, cartItems, setCartItems, o
             <div className="px-4 sm:px-6 py-2.5 sm:py-3 bg-[#F2ECE1] border-b border-[#E5DBCA]">
               <div className="flex items-center justify-between text-[11px] sm:text-xs font-medium text-[#183B2B] mb-1.5">
                 <span>
-                  {isTestProductOnly
-                    ? '🎉 FREE Delivery applied for Test Product!'
-                    : subtotal >= freeShippingThreshold 
+                  {subtotal >= freeShippingThreshold 
                     ? '🎉 You unlocked FREE Delivery!' 
                     : `Add ₹${freeShippingThreshold - subtotal} more for FREE shipping`}
                 </span>

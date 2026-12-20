@@ -748,55 +748,6 @@ export const PRODUCTS_CATALOG = [
     variations: [
       { label: '200ml', weight: '200 ML', price: 206, originalPrice: 217 }
     ]
-  },
-  {
-    id: 'prod-test-rs1',
-    name: 'Test Product (₹1)',
-    hindiName: 'टेस्ट प्रोडक्ट - वेबसाइट चेकिंग',
-    category: 'Bhasma',
-    categoryId: 'bhasma',
-    price: 1,
-    originalPrice: 1,
-    weight: 'Test Pack',
-    rating: 5.0,
-    reviewsCount: 1,
-    image: '/products/abhrak-bhasma.png',
-    gallery: [
-      '/products/abhrak-bhasma.png'
-    ],
-    tag: 'Test Product • ₹1',
-    inStock: true,
-    indicates: 'Website Cart, Checkout & Payment Gateway Testing',
-    shortDescription: '₹1 test product for verifying cart, checkout, and Razorpay UPI payment gateway functionality.',
-    fullDescription: 'Temporary ₹1 test listing to verify end-to-end website functionality including Add to Cart, Buy Now, Checkout, and Payment Gateway processing.',
-    benefits: [
-      'Verifies cart and checkout flow',
-      'Verifies ₹1 live payment gateway transaction'
-    ],
-    keyIngredients: [
-      'Test Listing'
-    ],
-    whyChoose: [
-      'For live website & payment testing'
-    ],
-    specifications: {
-      brand: 'Veda Finder',
-      productName: 'Test Product (₹1)',
-      category: 'Test',
-      mainIngredient: 'Test',
-      form: 'Test Pack',
-      netQuantity: '1 Unit',
-      recommendedUsage: 'For website testing only',
-      howToUse: 'Add to cart and complete test checkout',
-      suitableFor: 'Testing',
-      storage: 'N/A'
-    },
-    safetyInfo: [
-      'For website functionality and payment gateway testing only.'
-    ],
-    variations: [
-      { label: 'Test', weight: 'Test Pack', price: 1, originalPrice: 1 }
-    ]
   }
 ];
 
