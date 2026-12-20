@@ -278,6 +278,22 @@ export default function AdminPage({
       indicates: 'Liver & Spleen Enlargement, Sluggish Liver, Jaundice, Chronic Liver Disease',
       ingredients: 'Hepatoprotective Ayurvedic Herbal Formulation',
       usage: 'Children: 1 tsp twice daily; Adults: 2 tsp twice daily or as directed by Physician.'
+    },
+    {
+      id: 'p15',
+      sku: 'VF-TEST-001',
+      name: 'Test Product (₹1)',
+      hindiName: 'टेस्ट प्रोडक्ट - वेबसाइट चेकिंग',
+      category: 'Bhasma',
+      price: 1,
+      originalPrice: 1,
+      stock: 100,
+      salesCount: 0,
+      status: 'In Stock',
+      image: '/products/abhrak-bhasma.png',
+      indicates: 'Website Cart, Checkout & Payment Gateway Testing',
+      ingredients: 'Test Listing',
+      usage: 'For live website & payment testing.'
     }
   ]);
 
