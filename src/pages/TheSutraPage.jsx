@@ -720,7 +720,7 @@ export default function TheSutraPage({ onNavigate }) {
               </div>
 
               <a
-                href="https://forms.gle/qALoWouWupuNbxxz8"
+                href="https://docs.google.com/forms/d/e/1FAIpQLSeqmm7YLdhZ2kUg2sJclETAKzmHL8Ypptmv3rQOAtkP_oG0qg/viewform?usp=publish-editor"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-[#183B2B] to-[#122E21] hover:from-[#1F4D38] hover:to-[#183B2B] text-[#FAF7F2] font-bold text-sm sm:text-base border border-[#C59A4E]/50 shadow-xl hover:shadow-2xl hover:scale-[1.02] active:scale-95 transition-all group"
